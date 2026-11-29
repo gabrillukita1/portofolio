@@ -1,3 +1,4 @@
+/* ─── HERO ─────────────────────────────────────────────── */
 .hero {
   margin: 0 var(--gutter);
   position: relative;
@@ -10,9 +11,10 @@
   border: 1px solid var(--line);
 }
 .intro {
-  padding: 24px 0 24px clamp(16px, 2.4vw, 46px);
+  padding: 56px 24px 24px clamp(16px, 2.4vw, 46px);
+  max-width: 100%;
   position: relative;
-  z-index: 1;
+  z-index: 3;
   pointer-events: none;
 }
 .intro a {
@@ -29,8 +31,9 @@
   height: 5px;
   background: var(--yellow);
 }
+
 h1 {
-  font-size: clamp(62px, 5.95vw, 116px);
+  font-size: clamp(3.25rem, 6.6vw, 6.25rem);
   line-height: 0.96;
   letter-spacing: -0.073em;
   color: var(--cobalt);
@@ -55,13 +58,31 @@ h1 span + span {
     transform: none;
   }
 }
-.intro p {
-  max-width: 49ch;
-  padding-right: 12px;
-  font-size: clamp(17px, 1.25vw, 18px);
-  line-height: 1.58;
+
+/* ── Hero facts list ── */
+.hero-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
   margin: 0 0 22px;
+  font: 700 12.5px/1.4 "Courier New", monospace;
+  letter-spacing: 0.04em;
+  color: var(--ink);
 }
+.hero-facts li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.hero-facts li span {
+  font-size: 11px;
+  color: #e4452a;
+  flex-shrink: 0;
+}
+
+/* ── Portrait ── */
 .portrait-stage {
   align-self: stretch;
   position: relative;
@@ -70,6 +91,7 @@ h1 span + span {
   align-items: end;
   pointer-events: none;
 }
+
 .portrait {
   position: absolute;
   bottom: 56px;
@@ -109,17 +131,34 @@ h1 span + span {
     700 14px Arial,
     sans-serif;
   pointer-events: auto;
+  transition: transform 150ms ease, box-shadow 150ms ease;
 }
 .switch:hover {
   background: white;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px var(--ink);
 }
+
+/* ── Job ticket ── */
 .job-ticket {
   position: relative;
   margin: 0 clamp(12px, 2vw, 32px) 0 6px;
   padding: 22px 18px 0;
-  background: #fffdf2;
+  background: var(--cream);
   border: var(--rule);
   box-shadow: var(--print-shadow);
+}
+.ticket-asterisk {
+  position: absolute;
+  top: -28px;
+  right: -20px;
+  font: 72px/1 Georgia, serif;
+  color: #e4452a;
+  transform: rotate(12deg);
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+  text-shadow: 2px 2px 0 var(--ink);
 }
 .job-ticket::before,
 .job-ticket::after {
@@ -155,7 +194,7 @@ h1 span + span {
 .hero-foot {
   display: flex;
   justify-content: space-between;
-  padding: 10px 0;
+  padding: 10px 0 16px;
 }
 .hero-foot div {
   display: flex;
@@ -163,29 +202,46 @@ h1 span + span {
 }
 .press-strip {
   position: relative;
-  z-index: 2;
+  z-index: 7;
   display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  gap: 8px;
   margin: 0 -8px -8px;
-  padding: 8px 10px;
+  padding: 0;
   list-style: none;
   background: var(--yellow);
-  border-block: var(--rule);
+  border-block: 2px solid var(--ink);
   color: var(--ink);
   transform: rotate(-0.7deg);
-  font: 800 clamp(18px, 1.5vw, 21px) / 1.1 var(--display);
+  overflow: hidden;
+}
+.ticker-track {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding-block: 12px;
+  animation: ticker-scroll 28s linear infinite;
+  white-space: nowrap;
+  font: 800 clamp(18px, 1.5vw, 20px) / 1.1 var(--display);
   letter-spacing: -0.025em;
   text-transform: uppercase;
 }
-.press-strip li {
+.press-strip:hover .ticker-track {
+  animation-play-state: paused;
+}
+.ticker-track li {
+  display: inline-flex;
+  align-items: center;
   white-space: nowrap;
+  padding: 0 clamp(12px, 2vw, 32px);
 }
-.press-strip span {
-  color: #c13d23;
-  margin-left: clamp(4px, 2vw, 35px);
+.ticker-track li span {
+  color: var(--orange-red);
+  margin-left: clamp(12px, 2vw, 32px);
 }
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
 @media (max-width: 980px) {
   .stage {
     grid-template-columns: 1fr;
@@ -202,10 +258,12 @@ h1 span + span {
     font-size: clamp(46px, 13vw, 84px);
     margin: 16px 0;
   }
-  .intro p {
-    font-size: 16px;
-    padding: 0;
-    margin: auto;
+  .hero-facts {
+    align-items: center;
+    margin: 0 auto 12px;
+  }
+  .hero-facts li {
+    justify-content: center;
   }
   .intro .work-link {
     display: none;
@@ -218,10 +276,15 @@ h1 span + span {
     max-width: 100%;
   }
   .job-ticket {
-    margin: 10px auto 16px;
+    margin: 14px auto 16px;
     width: min(90%, 420px);
     text-align: center;
-    padding: 10px 16px 0;
+    padding: 12px 16px 0;
+  }
+  .ticket-asterisk {
+    font-size: 54px;
+    top: -22px;
+    right: -10px;
   }
   .job-ticket strong {
     margin: 4px 0;
@@ -234,10 +297,17 @@ h1 span + span {
   .hero-foot {
     font-size: 9px;
   }
-  .press-strip {
-    flex-wrap: wrap;
+  .ticker-track {
     font-size: 16px;
-    justify-content: center;
-    gap: 4px 12px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none !important;
+  }
+  .switch {
+    transition: none !important;
   }
 }

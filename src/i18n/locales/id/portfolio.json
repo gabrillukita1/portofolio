@@ -1,46 +1,51 @@
 {
-  "role": "Rekayasawan Perangkat Lunak",
-  "intro": "Saya mengembangkan aplikasi web dan mobile untuk kebutuhan asuransi dan usaha keluarga. Pekerjaan saya mencakup antarmuka Flutter, layanan backend Java, dan migrasi basis data.",
+  "role": "SOFTWARE ENGINEER",
+  "facts": [
+    "Sleman, DI Yogyakarta",
+    "Fullstack developer, bidang asuransi",
+    "Mobile, web, dan database"
+  ],
   "about": {
-    "lead": "Latar belakang <em>Sistem Informasi</em> membantu saya memahami kaitan antara kebutuhan pengguna dan cara kerja sistem.",
-    "body": "Saya memetakan alur kerja pengguna, memperjelas kebutuhan di setiap langkah, dan mendokumentasikan keputusan yang menjadi acuan pengembangan.",
+    "lead": "Berbekal latar belakang <em>Sistem Informasi</em>, saya lebih mudah memahami alur bisnis perusahaan dan berdiskusi dengan user.",
+    "body": "Saya mulai dari frontend di tim lima orang saat magang, ikut merancang alur pengguna untuk platform asuransi banjir. Sekarang jangkauan kerja saya lebih luas, dari Flutter di sisi mobile sampai migrasi database di aplikasi asuransi.",
     "education": "Pendidikan · 2019–2024",
     "degree": "Sistem Informasi",
-    "gpa": "IPK 3,70/4,00"
+    "gpa": "IPK 3,70 / 4,00"
   },
   "car": {
     "date": "Mar 2025–sekarang · Surakarta",
-    "role": "Pengembang Perangkat Lunak (Fullstack)",
-    "home": "Saya mengusulkan dan mengimplementasikan <mark>desain ulang sebagian besar halaman utama i-Care</mark> menggunakan Flutter dan GetX.",
-    "migration": "Saya berkontribusi dalam migrasi basis data Precentia Life dari IBM Db2 ke PostgreSQL dan turut mendukung migrasi i-Care.",
-    "services": "Saya mengembangkan layanan Spring Boot dan modul web Java Struts, memelihara fitur i-Care yang memakai Firebase, serta berkolaborasi melalui Gitblit."
+    "role": "Software Developer (Fullstack)",
+    "home": "Mengusulkan dan mengerjakan <mark>redesign sebagian besar halaman utama i-Care</mark> dengan Flutter dan GetX.",
+    "migration": "Bersama tim, memigrasi Precentia Life (aplikasi inti asuransi) dari IBM Db2 ke PostgreSQL, dan membantu migrasi database i-Care.",
+    "services": "Ikut maintenance service Spring Boot dan modul web Java Struts, termasuk enhancement dan bug fixing, serta fitur i-Care yang memakai Firebase. Kolaborasi dengan tim lewat Gitblit."
   },
   "gigih": {
     "date": "Feb–Agu 2022",
-    "role": "Pengembang Frontend Magang",
-    "workflow": "Saya menggali kebutuhan dan merancang alur pengguna untuk platform asuransi banjir dan penanganan bencana.",
-    "react": "Saya mengembangkan antarmuka web dengan React dan menerbitkannya melalui Vercel."
+    "role": "Frontend Engineer Intern",
+    "workflow": "Ikut merancang user flow untuk platform asuransi banjir dan penanganan bencana, dalam tim berisi lima orang.",
+    "react": "Fokus di frontend: membuat antarmuka web dengan React, lalu deploy ke Vercel."
   },
   "skills": {
-    "mobile": "Aplikasi mobile",
+    "mobile": "Mobile",
     "web": "Web & Backend",
     "data": "Data",
     "systems": "Analisis Sistem",
-    "migration": "migrasi basis data",
-    "analysis": "Penggalian kebutuhan, pemetaan proses, UML, spesifikasi fungsional"
+    "migration": "migrasi database",
+    "analysis": "Analisis kebutuhan, pemetaan proses, UML, spesifikasi fungsional"
   },
   "projects": {
     "heading": "Proyek pilihan",
     "cico": {
       "type": "Aplikasi mobile",
-      "body": "Saya sedang mengembangkan kembali aplikasi check-in pengemudi. Saya menelusuri kode aplikasi mobile dan admin, lalu mendokumentasikan API untuk check-in, pembayaran, dan penugasan pengemudi.",
+      "body": "Sedang mengerjakan revitalisasi aplikasi check-in pengemudi. Saya membedah kode mobile dan admin-nya, lalu mendokumentasikan API di balik check-in, pembayaran, dan penugasan.",
       "alt": "Halaman check-in pengemudi dengan kontrol geser"
     },
     "buku": {
       "type": "Aplikasi web progresif",
-      "body": "Saya membuat PWA dwibahasa untuk usaha keluarga. Aplikasi ini menghitung upah pengolahan bawang sesuai tarif yang berlaku saat pekerjaan dilakukan, mencatat pesanan rumah makan, dan menampilkan tagihan yang belum lunas. Tombol besar dan navigasi yang jelas memudahkan pengguna yang lebih tua.",
+      "body": "PWA untuk usaha keluarga saya. Aplikasi ini menghitung upah pengolahan bawang dari tarif yang berlaku saat pekerjaan dilakukan, mencatat pesanan rumah makan, dan menandai tagihan yang belum lunas.",
       "alt": "Rekap upah dengan dua contoh transaksi"
     }
   },
-  "contact": "Hubungi saya."
+  "contact": "Hubungi saya.",
+  "openForWork": "✱ TERBUKA UNTUK PROYEK BARU ✱"
 }

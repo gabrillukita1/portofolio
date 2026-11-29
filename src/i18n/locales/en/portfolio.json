@@ -1,9 +1,13 @@
 {
   "role": "Software Engineer",
-  "intro": "I build and improve web and mobile applications, from insurance systems to tools for my family’s business. My work spans Flutter interfaces, Java services, and database migrations.",
+  "facts": [
+    "Sleman, Yogyakarta, Indonesia",
+    "Fullstack developer, insurance",
+    "Mobile, web, and database"
+  ],
   "about": {
-    "lead": "My background in <em>Information Systems</em> helps me connect user needs with the way a system works.",
-    "body": "I map the steps people take, clarify what they need at each step, and document the decisions that guide development.",
+    "lead": "With an <em>Information Systems</em> background, I can follow the company's business flows more easily and talk things through with users.",
+    "body": "I started in frontend, in a team of five on a flood insurance platform during my internship, helping design the user flows. Now my work reaches further, from Flutter on mobile to database migrations in an insurance app.",
     "education": "Education · 2019–2024",
     "degree": "Information Systems",
     "gpa": "GPA 3.70/4.00"
@@ -11,15 +15,15 @@
   "car": {
     "date": "Mar 2025–Present · Surakarta",
     "role": "Software Developer (Fullstack)",
-    "home": "I proposed and implemented a <mark>redesign of most of the i-Care home screen</mark> using Flutter and GetX.",
-    "migration": "I contributed to the Precentia Life database migration from IBM Db2 to PostgreSQL and supported the i-Care migration.",
-    "services": "I build Spring Boot services and Java Struts web modules, maintain i-Care features that use Firebase, and collaborate through Gitblit."
+    "home": "Proposed and built a <mark>redesign of most of the i-Care home screen</mark> with Flutter and GetX.",
+    "migration": "Worked with the team to migrate Precentia Life, our core insurance app, from IBM Db2 to PostgreSQL, and helped with the i-Care database migration.",
+    "services": "Help maintain Spring Boot services and Java Struts web modules, including enhancements and bug fixes, plus i-Care features on Firebase. Work with the team through Gitblit."
   },
   "gigih": {
     "date": "Feb–Aug 2022",
     "role": "Frontend Engineer Intern",
-    "workflow": "I gathered requirements and designed workflows for a flood insurance and disaster management platform.",
-    "react": "I developed its web interfaces with React and deployed them to Vercel."
+    "workflow": "Helped design user flows for a flood insurance and disaster management platform, in a team of five.",
+    "react": "Focused on frontend: built the web interface in React and deployed it to Vercel."
   },
   "skills": {
     "mobile": "Mobile",
@@ -38,9 +42,10 @@
     },
     "buku": {
       "type": "Progressive web app",
-      "body": "I built a bilingual PWA for my family’s business. It calculates onion-processing wages using historical rates, tracks restaurant orders, and shows which invoices are unpaid. Large controls and clear navigation make it easier for older users.",
+      "body": "A PWA for my family's business. It calculates onion-processing wages using historical rates, tracks restaurant orders, and shows which invoices are unpaid.",
       "alt": "Wage recap showing two sample transactions"
     }
   },
-  "contact": "Get in touch."
+  "contact": "Get in touch.",
+  "openForWork": "✱ OPEN FOR NEW PROJECTS ✱"
 }

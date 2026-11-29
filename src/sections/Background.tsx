@@ -5,7 +5,16 @@ export function About() {
   const { t } = useTranslation();
   return (
     <section id="about" className="section spread reveal">
-      <h2>{t("nav.about")}</h2>
+      <div className="tear-top" aria-hidden="true" />
+      <div className="tape tape-1" aria-hidden="true" />
+      <span className="about-asterisk" aria-hidden="true">
+        ✱
+      </span>
+
+      <div>
+        <h2>{t("nav.about")}</h2>
+      </div>
+
       <div>
         <p className="lead">
           <Trans
@@ -19,7 +28,7 @@ export function About() {
           <div className="label">{t("portfolio:about.education")}</div>
           <strong>{t("portfolio:about.degree")}</strong>
           <p>
-            Universitas Pembangunan Nasional “Veteran” Yogyakarta
+            Universitas Pembangunan Nasional Veteran Yogyakarta
             <br />
             {t("portfolio:about.gpa")}
           </p>
@@ -34,6 +43,8 @@ export function Experience() {
   return (
     <section id="experience" className="section spread reveal">
       <h2>{t("nav.experience")}</h2>
+
+      {/* Kolom kanan: artikel */}
       <div>
         <article>
           <div className="label">{t("portfolio:car.date")}</div>

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+
 function CassetteSticker() {
   return (
     <svg
@@ -55,6 +56,9 @@ export function Skills() {
     <section id="skills" className="section spread reveal">
       <div className="cassette-column">
         <h2>{t("nav.skills")}</h2>
+        <span className="cassette-label" aria-hidden="true">
+          SIDE A · TRACKLIST
+        </span>
         <CassetteSticker />
       </div>
       <ol className="tracklist">

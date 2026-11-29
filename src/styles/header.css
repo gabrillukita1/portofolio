@@ -81,15 +81,35 @@
   padding: 6px;
 }
 .contact-pill select {
-  font-size: 13px;
-  font-weight: 600;
+  height: 100%;
+  font: 700 11.5px/1 "Courier New", monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--ink);
   background: transparent;
-  border: 0;
-  border-radius: 8px;
-  padding: 6px 1px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 0 28px 0 13px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2310182c' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+.contact-pill select:hover {
+  background-color: var(--yellow);
+  border-color: var(--ink);
+}
+.contact-pill select:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 2px;
 }
 .contact-link {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
   color: white;
   background: var(--ink);
   font-weight: 700;
@@ -166,5 +186,10 @@
   .contact-link {
     min-height: 44px;
     padding-inline: 14px;
+  }
+  .contact-pill select {
+    width: 100%;
+    padding-right: 32px;
+    margin-bottom: 6px;
   }
 }
