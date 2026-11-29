@@ -10,3 +10,8 @@ screenshots/
 /public/chrome.webp
 /public/portrait.webp
 /public/images/gabril-natural.webp
+# Cloudflare
+.wrangler/
+.cloudflare/
+.dev.vars
+.dev.vars.*
