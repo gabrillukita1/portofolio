@@ -1,0 +1,243 @@
+.hero {
+  margin: 0 var(--gutter);
+  position: relative;
+}
+.stage {
+  display: grid;
+  grid-template-columns: 40% 38% 22%;
+  align-items: center;
+  min-height: max(575px, calc(100svh - 183px));
+  border: 1px solid var(--line);
+}
+.intro {
+  padding: 24px 0 24px clamp(16px, 2.4vw, 46px);
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+.intro a {
+  pointer-events: auto;
+}
+.role {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.role::before {
+  content: "";
+  width: 28px;
+  height: 5px;
+  background: var(--yellow);
+}
+h1 {
+  font-size: clamp(62px, 5.95vw, 116px);
+  line-height: 0.96;
+  letter-spacing: -0.073em;
+  color: var(--cobalt);
+  text-shadow: 2px 2px var(--yellow);
+  margin: 22px 0;
+}
+h1 span {
+  display: block;
+  white-space: nowrap;
+  animation: name-in 0.85s both;
+}
+h1 span + span {
+  animation-delay: 80ms;
+}
+@keyframes name-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.intro p {
+  max-width: 49ch;
+  padding-right: 12px;
+  font-size: clamp(17px, 1.25vw, 18px);
+  line-height: 1.58;
+  margin: 0 0 22px;
+}
+.portrait-stage {
+  align-self: stretch;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  pointer-events: none;
+}
+.portrait {
+  position: absolute;
+  bottom: 56px;
+  height: min(calc(100% - 56px), 57vw);
+  aspect-ratio: 1085/1450;
+  pointer-events: auto;
+}
+.portrait img,
+.portrait canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.portrait canvas,
+.portrait.painting img.behind {
+  opacity: 0;
+}
+.portrait.painting canvas {
+  opacity: 1;
+}
+.switch {
+  position: absolute;
+  bottom: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 43px;
+  padding: 9px 16px;
+  border: var(--rule);
+  border-radius: 4px;
+  background: var(--yellow);
+  color: var(--ink);
+  box-shadow: 3px 3px var(--ink);
+  font:
+    700 14px Arial,
+    sans-serif;
+  pointer-events: auto;
+}
+.switch:hover {
+  background: white;
+}
+.job-ticket {
+  position: relative;
+  margin: 0 clamp(12px, 2vw, 32px) 0 6px;
+  padding: 22px 18px 0;
+  background: #fffdf2;
+  border: var(--rule);
+  box-shadow: var(--print-shadow);
+}
+.job-ticket::before,
+.job-ticket::after {
+  content: "";
+  position: absolute;
+  bottom: 30px;
+  width: 13px;
+  height: 13px;
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: 50%;
+}
+.job-ticket::before {
+  left: -8px;
+  clip-path: inset(0 0 0 50%);
+}
+.job-ticket::after {
+  right: -8px;
+  clip-path: inset(0 50% 0 0);
+}
+.job-ticket strong {
+  display: block;
+  margin: 10px 0 4px;
+  font: 750 clamp(21px, 2.1vw, 38px) / 1.04 var(--display);
+  letter-spacing: -0.045em;
+}
+.ticket-stub {
+  margin: 14px -12px 0;
+  padding: 9px 12px;
+  border-top: 1px dashed var(--ink);
+  color: var(--cobalt);
+}
+.hero-foot {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.hero-foot div {
+  display: flex;
+  gap: 18px;
+}
+.press-strip {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 8px;
+  margin: 0 -8px -8px;
+  padding: 8px 10px;
+  list-style: none;
+  background: var(--yellow);
+  border-block: var(--rule);
+  color: var(--ink);
+  transform: rotate(-0.7deg);
+  font: 800 clamp(18px, 1.5vw, 21px) / 1.1 var(--display);
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+.press-strip li {
+  white-space: nowrap;
+}
+.press-strip span {
+  color: #c13d23;
+  margin-left: clamp(4px, 2vw, 35px);
+}
+@media (max-width: 980px) {
+  .stage {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .intro {
+    text-align: center;
+    padding: 32px 12px 0;
+  }
+  .role {
+    justify-content: center;
+  }
+  h1 {
+    font-size: clamp(46px, 13vw, 84px);
+    margin: 16px 0;
+  }
+  .intro p {
+    font-size: 16px;
+    padding: 0;
+    margin: auto;
+  }
+  .intro .work-link {
+    display: none;
+  }
+  .portrait-stage {
+    height: clamp(350px, 100vw, 510px);
+  }
+  .portrait {
+    height: calc(100% - 56px);
+    max-width: 100%;
+  }
+  .job-ticket {
+    margin: 10px auto 16px;
+    width: min(90%, 420px);
+    text-align: center;
+    padding: 10px 16px 0;
+  }
+  .job-ticket strong {
+    margin: 4px 0;
+  }
+  .ticket-stub {
+    margin-top: 4px;
+  }
+}
+@media (max-width: 600px) {
+  .hero-foot {
+    font-size: 9px;
+  }
+  .press-strip {
+    flex-wrap: wrap;
+    font-size: 16px;
+    justify-content: center;
+    gap: 4px 12px;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "about": "Tentang",
+    "experience": "Pengalaman",
+    "skills": "Keahlian",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "title": "Gabril Cahya Lukita — Rekayasawan Perangkat Lunak",
+  "skip": "Lewati pengantar",
+  "navigation": "Navigasi utama",
+  "open": "Buka menu",
+  "close": "Tutup menu",
+  "language": "Bahasa",
+  "intro": "Perkenalan",
+  "work": "Lihat proyek saya",
+  "currently": "Saat ini",
+  "since": "Sejak 2025",
+  "scroll": "Gulir ke bawah",
+  "ticker": "Teknologi pilihan",
+  "switch": "Ganti potret",
+  "natural": "Foto Gabril Cahya Lukita",
+  "drawing": "Ilustrasi Gabril dengan bintang kuning dan anjing putih",
+  "repo": "Lihat repositori",
+  "repoLabel": "{{name}} di GitHub"
+}

@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "title": "Gabril Cahya Lukita — Software Engineer",
+  "skip": "Skip introduction",
+  "navigation": "Main navigation",
+  "open": "Open menu",
+  "close": "Close menu",
+  "language": "Language",
+  "intro": "Introduction",
+  "work": "Explore my work",
+  "currently": "Currently",
+  "since": "Since 2025",
+  "scroll": "Scroll to explore",
+  "ticker": "Technology highlights",
+  "switch": "Switch portrait",
+  "natural": "Photograph of Gabril Cahya Lukita",
+  "drawing": "Gabril with a yellow star and a white doodle dog",
+  "repo": "View repository",
+  "repoLabel": "{{name}} on GitHub"
+}

@@ -1,0 +1,46 @@
+{
+  "role": "Software Engineer",
+  "intro": "I build and improve web and mobile applications, from insurance systems to tools for my family’s business. My work spans Flutter interfaces, Java services, and database migrations.",
+  "about": {
+    "lead": "My background in <em>Information Systems</em> helps me connect user needs with the way a system works.",
+    "body": "I map the steps people take, clarify what they need at each step, and document the decisions that guide development.",
+    "education": "Education · 2019–2024",
+    "degree": "Information Systems",
+    "gpa": "GPA 3.70/4.00"
+  },
+  "car": {
+    "date": "Mar 2025–Present · Surakarta",
+    "role": "Software Developer (Fullstack)",
+    "home": "I proposed and implemented a <mark>redesign of most of the i-Care home screen</mark> using Flutter and GetX.",
+    "migration": "I contributed to the Precentia Life database migration from IBM Db2 to PostgreSQL and supported the i-Care migration.",
+    "services": "I build Spring Boot services and Java Struts web modules, maintain i-Care features that use Firebase, and collaborate through Gitblit."
+  },
+  "gigih": {
+    "date": "Feb–Aug 2022",
+    "role": "Frontend Engineer Intern",
+    "workflow": "I gathered requirements and designed workflows for a flood insurance and disaster management platform.",
+    "react": "I developed its web interfaces with React and deployed them to Vercel."
+  },
+  "skills": {
+    "mobile": "Mobile",
+    "web": "Web & Backend",
+    "data": "Data",
+    "systems": "Systems Analysis",
+    "migration": "database migration",
+    "analysis": "Requirements gathering, process mapping, UML, functional specifications"
+  },
+  "projects": {
+    "heading": "Selected projects",
+    "cico": {
+      "type": "Mobile application",
+      "body": "I’m working on the revitalization of a driver check-in app. I reviewed the mobile and admin codebases and documented the APIs behind check-in, payments, and dispatch.",
+      "alt": "Driver check-in screen with a swipe control"
+    },
+    "buku": {
+      "type": "Progressive web app",
+      "body": "I built a bilingual PWA for my family’s business. It calculates onion-processing wages using historical rates, tracks restaurant orders, and shows which invoices are unpaid. Large controls and clear navigation make it easier for older users.",
+      "alt": "Wage recap showing two sample transactions"
+    }
+  },
+  "contact": "Get in touch."
+}

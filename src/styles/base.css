@@ -1,0 +1,133 @@
+:root {
+  --paper: #faf7ef;
+  --ink: #10182c;
+  --cobalt: #203db5;
+  --yellow: #ffe23c;
+  --pink: #ee438a;
+  --line: #b9b3a5;
+  --display: "Bricolage Grotesque Variable", Arial, sans-serif;
+  --gutter: clamp(20px, 4.6vw, 90px);
+  --rule: 1px solid var(--ink);
+  --print-shadow: 4px 4px var(--ink);
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    16px/1.58 Arial,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  position: relative;
+  margin: 0;
+}
+body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background: url("/images/grain.png") repeat;
+  opacity: 0.065;
+}
+main {
+  padding-top: 88px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--cobalt);
+}
+:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 4px;
+}
+button,
+select {
+  font: inherit;
+  cursor: pointer;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  letter-spacing: -0.06em;
+  line-height: 1.03;
+  margin: 0;
+}
+h2 {
+  font-size: clamp(40px, 4.6vw, 80px);
+  font-weight: 800;
+}
+h3 {
+  font-size: clamp(23px, 2.3vw, 36px);
+}
+section[id],
+footer[id] {
+  scroll-margin-top: 96px;
+}
+.label,
+.role,
+.ticket-stub,
+.hero-foot {
+  font:
+    700 11px/1.5 "Courier New",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.work-link {
+  border-bottom: 1px solid currentColor;
+  color: var(--cobalt);
+  font-weight: 700;
+  font-size: 14px;
+  padding-bottom: 3px;
+}
+.skip {
+  position: fixed;
+  top: -90px;
+  left: 20px;
+  z-index: 20;
+  padding: 10px;
+  background: white;
+}
+.skip:focus {
+  top: 10px;
+}
+.reveal {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.shown,
+.reveal:focus-within {
+  opacity: 1;
+}
+@media (max-width: 980px) {
+  main {
+    padding-top: 68px;
+  }
+  section[id],
+  footer[id] {
+    scroll-margin-top: 76px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1;
+  }
+}

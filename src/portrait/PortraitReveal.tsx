@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { naturalPortrait, illustratedPortrait } from "./portraitAssets";
+import { useTranslation } from "react-i18next";
 import type { attachPortrait } from "./portraitEngine";
 type Engine = Awaited<ReturnType<typeof attachPortrait>>;
 
 export function PortraitReveal() {
+  const { t } = useTranslation();
   const host = useRef<HTMLDivElement>(null),
     engine = useRef<Engine | null>(null),
     selected = useRef(false);
@@ -58,7 +60,7 @@ export function PortraitReveal() {
         <img
           className={ready ? "behind" : ""}
           src={illustrated ? illustratedPortrait : naturalPortrait}
-          alt={illustrated ? "Gabril with a yellow star and a white doodle dog" : "Gabril Cahya Lukita"}
+          alt={t(illustrated ? "drawing" : "natural")}
           fetchPriority="high"
         />
       </div>
@@ -73,7 +75,7 @@ export function PortraitReveal() {
         >
           <path d="m3 7 4-4m-4 4 4 4M3 7h12a5 5 0 0 1 5 5M21 17l-4 4m4-4-4-4m4 4H9a5 5 0 0 1-5-5" />
         </svg>
-        Switch portrait
+        {t("switch")}
       </button>
     </div>
   );

@@ -1,0 +1,46 @@
+{
+  "role": "Rekayasawan Perangkat Lunak",
+  "intro": "Saya mengembangkan aplikasi web dan mobile untuk kebutuhan asuransi dan usaha keluarga. Pekerjaan saya mencakup antarmuka Flutter, layanan backend Java, dan migrasi basis data.",
+  "about": {
+    "lead": "Latar belakang <em>Sistem Informasi</em> membantu saya memahami kaitan antara kebutuhan pengguna dan cara kerja sistem.",
+    "body": "Saya memetakan alur kerja pengguna, memperjelas kebutuhan di setiap langkah, dan mendokumentasikan keputusan yang menjadi acuan pengembangan.",
+    "education": "Pendidikan · 2019–2024",
+    "degree": "Sistem Informasi",
+    "gpa": "IPK 3,70/4,00"
+  },
+  "car": {
+    "date": "Mar 2025–sekarang · Surakarta",
+    "role": "Pengembang Perangkat Lunak (Fullstack)",
+    "home": "Saya mengusulkan dan mengimplementasikan <mark>desain ulang sebagian besar halaman utama i-Care</mark> menggunakan Flutter dan GetX.",
+    "migration": "Saya berkontribusi dalam migrasi basis data Precentia Life dari IBM Db2 ke PostgreSQL dan turut mendukung migrasi i-Care.",
+    "services": "Saya mengembangkan layanan Spring Boot dan modul web Java Struts, memelihara fitur i-Care yang memakai Firebase, serta berkolaborasi melalui Gitblit."
+  },
+  "gigih": {
+    "date": "Feb–Agu 2022",
+    "role": "Pengembang Frontend Magang",
+    "workflow": "Saya menggali kebutuhan dan merancang alur pengguna untuk platform asuransi banjir dan penanganan bencana.",
+    "react": "Saya mengembangkan antarmuka web dengan React dan menerbitkannya melalui Vercel."
+  },
+  "skills": {
+    "mobile": "Aplikasi mobile",
+    "web": "Web & Backend",
+    "data": "Data",
+    "systems": "Analisis Sistem",
+    "migration": "migrasi basis data",
+    "analysis": "Penggalian kebutuhan, pemetaan proses, UML, spesifikasi fungsional"
+  },
+  "projects": {
+    "heading": "Proyek pilihan",
+    "cico": {
+      "type": "Aplikasi mobile",
+      "body": "Saya sedang mengembangkan kembali aplikasi check-in pengemudi. Saya menelusuri kode aplikasi mobile dan admin, lalu mendokumentasikan API untuk check-in, pembayaran, dan penugasan pengemudi.",
+      "alt": "Halaman check-in pengemudi dengan kontrol geser"
+    },
+    "buku": {
+      "type": "Aplikasi web progresif",
+      "body": "Saya membuat PWA dwibahasa untuk usaha keluarga. Aplikasi ini menghitung upah pengolahan bawang sesuai tarif yang berlaku saat pekerjaan dilakukan, mencatat pesanan rumah makan, dan menampilkan tagihan yang belum lunas. Tombol besar dan navigasi yang jelas memudahkan pengguna yang lebih tua.",
+      "alt": "Rekap upah dengan dua contoh transaksi"
+    }
+  },
+  "contact": "Hubungi saya."
+}
