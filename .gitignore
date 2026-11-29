@@ -1,0 +1,12 @@
+node_modules/
+dist/
+screenshots/
+.env
+.env.*
+*.log
+*.pem
+*.key
+/Rose-plum Britpop halftone collage.png
+/public/chrome.webp
+/public/portrait.webp
+/public/images/gabril-natural.webp
