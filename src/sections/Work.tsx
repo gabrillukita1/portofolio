@@ -3,7 +3,7 @@ import { email, github, linkedin, owner, projects } from "../data";
 const RANSOM_VARIANTS = [
   { font: "'Archivo Black', Arial Black, sans-serif",    bg: "#ffe23c",  color: "#10182c", r: "-3deg"  }, // A
   { font: "'Playfair Display', Georgia, serif",          bg: "#fffdf2",  color: "#10182c", r: "2deg"   }, // B
-  { font: "'Special Elite', 'Courier New', monospace",   bg: "#ee438a",  color: "#ffffff", r: "-2deg"  }, // C
+  { font: "'Special Elite', 'Courier New', monospace",   bg: "#ee438a",  color: "#10182c", r: "-2deg"  }, // C
   { font: "italic 'Playfair Display', Georgia, serif",   bg: "transparent", color: "#ffffff", r: "3deg", noBox: true }, // D 
   { font: "'Anton', 'Arial Black', sans-serif",          bg: "#fff3a0",  color: "#10182c", r: "-1.5deg" }, // E
   { font: "'Archivo Black', Arial Black, sans-serif",    bg: "#4a6de8",  color: "#ffffff", r: "2.5deg" }, // F
@@ -64,7 +64,8 @@ export function Projects() {
     <section id="projects" className="section reveal">
       <div className="project-banner">
         <h2>{t("portfolio:projects.heading")}</h2>
-        <span aria-hidden="true" className="print-mark">
+        <span className="roundel banner-roundel" aria-hidden="true" />
+        <span aria-hidden="true" className="print-mark banner-asterisk">
           ✱
         </span>
       </div>

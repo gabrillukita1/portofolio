@@ -8,7 +8,7 @@
   --yellow-pale: #fff3a0;
   --pink: #ee438a;
   --pink-pale: #fad4e8;
-  --orange-red: #c13d23;
+  --orange-red: #e4452a;
   --cream: #fffdf2;
   --line: #b9b3a5;
   --display: "Bricolage Grotesque Variable", Arial, sans-serif;
@@ -42,6 +42,7 @@ body::after {
   opacity: 0.065;
 }
 main {
+  overflow-x: clip;
   padding-top: 88px;
 }
 a {

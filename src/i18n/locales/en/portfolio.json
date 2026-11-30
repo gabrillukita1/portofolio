@@ -1,8 +1,8 @@
 {
-  "role": "Software Engineer",
+  "role": "Fullstack Developer",
   "facts": [
     "Sleman, Yogyakarta, Indonesia",
-    "Fullstack developer, insurance",
+    "Insurance industry",
     "Mobile, web, and database"
   ],
   "about": {
@@ -14,7 +14,7 @@
   },
   "car": {
     "date": "Mar 2025–Present · Surakarta",
-    "role": "Software Developer (Fullstack)",
+    "role": "Fullstack Developer",
     "home": "Proposed and built a <mark>redesign of most of the i-Care home screen</mark> with Flutter and GetX.",
     "migration": "Worked with the team to migrate Precentia Life, our core insurance app, from IBM Db2 to PostgreSQL, and helped with the i-Care database migration.",
     "services": "Help maintain Spring Boot services and Java Struts web modules, including enhancements and bug fixes, plus i-Care features on Firebase. Work with the team through Gitblit."

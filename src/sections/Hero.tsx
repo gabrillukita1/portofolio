@@ -39,28 +39,31 @@ export function Hero() {
           <span>IT–IDSI</span>
           <div className="ticket-stub">{t("since")}</div>
         </aside>
-      </div>
-      <div className="hero-foot">
-        <a href="#about">↓ {t("scroll")}</a>
-        <div>
-          <a href={github}>GitHub ↗</a>
-          <a href={linkedin}>LinkedIn ↗</a>
+        <div className="hero-foot">
+          <a href="#about">↓ {t("scroll")}</a>
+          <div>
+            <a href={github}>GitHub ↗</a>
+            <a href={linkedin}>LinkedIn ↗</a>
+          </div>
         </div>
       </div>
-      <ul className="press-strip" aria-label={t("ticker")}>
-        <li className="ticker-track" aria-hidden="true">
-          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((word, i) => (
-            <span key={i} style={{ display: "inline-flex", alignItems: "center", whiteSpace: "nowrap", padding: "0 clamp(12px, 2vw, 32px)" }}>
-              {word}
-              <span aria-hidden="true" style={{ color: "var(--orange-red)", marginLeft: "clamp(12px, 2vw, 32px)" }}>✱</span>
-            </span>
-          ))}
-        </li>
-        {/* Versi visibel untuk screen reader */}
-        <li className="sr-only">
-          {TICKER_ITEMS.join(" · ")}
-        </li>
-      </ul>
+      <div className="strip-wrap">
+        <div className="press-strip" aria-label={t("ticker")} role="group">
+          <span className="sr-only">{TICKER_ITEMS.join(" · ")}</span>
+          <div className="ticker-track" aria-hidden="true">
+            {[0, 1].map((half) => (
+              <div className="ticker-half" key={half}>
+                {Array.from({ length: 4 }, (_, repeat) =>
+                  TICKER_ITEMS.map((word) => (
+                    <span key={repeat + word}>{word}<b>✱</b></span>
+                  )),
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+        <span className="tape" aria-hidden="true" />
+      </div>
     </section>
   );
 }

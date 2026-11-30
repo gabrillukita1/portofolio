@@ -1,17 +1,23 @@
+:root {
+  --hero-offset: 98px;
+}
 /* ─── HERO ─────────────────────────────────────────────── */
 .hero {
-  margin: 0 var(--gutter);
+  background: var(--paper);
   position: relative;
 }
 .stage {
   display: grid;
-  grid-template-columns: 40% 38% 22%;
+  padding-inline: var(--gutter);
+  grid-template-columns: 44% 34% 22%;
+  grid-template-rows: 1fr auto;
+  grid-template-areas: "intro portrait ticket" "foot portrait switch";
   align-items: center;
-  min-height: max(575px, calc(100svh - 183px));
-  border: 1px solid var(--line);
+  min-height: max(520px, calc(100svh - var(--hero-offset)));
 }
 .intro {
-  padding: 56px 24px 24px clamp(16px, 2.4vw, 46px);
+  grid-area: intro;
+  padding-block: 0 clamp(48px, 9svh, 96px);
   max-width: 100%;
   position: relative;
   z-index: 3;
@@ -84,20 +90,16 @@ h1 span + span {
 
 /* ── Portrait ── */
 .portrait-stage {
-  align-self: stretch;
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: end;
-  pointer-events: none;
+  display: contents;
 }
 
 .portrait {
-  position: absolute;
-  bottom: 56px;
-  height: min(calc(100% - 56px), 57vw);
+  grid-area: portrait;
+  position: relative;
+  align-self: end;
+  justify-self: center;
+  width: min(100%, 56svh);
   aspect-ratio: 1085/1450;
-  pointer-events: auto;
 }
 .portrait img,
 .portrait canvas {
@@ -115,8 +117,9 @@ h1 span + span {
   opacity: 1;
 }
 .switch {
-  position: absolute;
-  bottom: 7px;
+  grid-area: switch;
+  justify-self: center;
+  margin-bottom: 32px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -141,6 +144,7 @@ h1 span + span {
 
 /* ── Job ticket ── */
 .job-ticket {
+  grid-area: ticket;
   position: relative;
   margin: 0 clamp(12px, 2vw, 32px) 0 6px;
   padding: 22px 18px 0;
@@ -192,50 +196,54 @@ h1 span + span {
   color: var(--cobalt);
 }
 .hero-foot {
+  grid-area: foot;
   display: flex;
-  justify-content: space-between;
-  padding: 10px 0 16px;
+  justify-content: flex-start;
+  gap: clamp(20px, 3vw, 40px);
+  padding: 10px 0 32px;
 }
 .hero-foot div {
   display: flex;
   gap: 18px;
 }
-.press-strip {
+.strip-wrap {
   position: relative;
-  z-index: 7;
-  display: flex;
-  margin: 0 -8px -8px;
-  padding: 0;
-  list-style: none;
+  z-index: 5;
+  margin-block: -1.15vw;
+}
+.press-strip {
+  width: 104%;
+  margin-left: -2%;
+  overflow: hidden;
   background: var(--yellow);
   border-block: 2px solid var(--ink);
-  color: var(--ink);
-  transform: rotate(-0.7deg);
-  overflow: hidden;
+  transform: rotate(-1.2deg);
 }
 .ticker-track {
   display: flex;
-  align-items: center;
-  gap: 0;
-  padding-block: 12px;
-  animation: ticker-scroll 28s linear infinite;
-  white-space: nowrap;
-  font: 800 clamp(18px, 1.5vw, 20px) / 1.1 var(--display);
-  letter-spacing: -0.025em;
+  width: max-content;
+  animation: ticker-scroll 56s linear infinite;
+  font: 800 clamp(16px, 1.5vw, 20px)/1.1 var(--display);
   text-transform: uppercase;
+}
+.ticker-half {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-width: 104vw;
+  padding-block: 12px;
+}
+.ticker-half span {
+  display: flex;
+  gap: clamp(12px, 2vw, 32px);
+  padding-inline: clamp(12px, 2vw, 32px);
+  white-space: nowrap;
+}
+.ticker-half b {
+  color: var(--orange-red);
 }
 .press-strip:hover .ticker-track {
   animation-play-state: paused;
-}
-.ticker-track li {
-  display: inline-flex;
-  align-items: center;
-  white-space: nowrap;
-  padding: 0 clamp(12px, 2vw, 32px);
-}
-.ticker-track li span {
-  color: var(--orange-red);
-  margin-left: clamp(12px, 2vw, 32px);
 }
 @keyframes ticker-scroll {
   from { transform: translateX(0); }
@@ -244,7 +252,9 @@ h1 span + span {
 
 @media (max-width: 980px) {
   .stage {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "intro" "ticket" "foot" "switch" "portrait";
     min-height: 0;
   }
   .intro {
@@ -268,12 +278,16 @@ h1 span + span {
   .intro .work-link {
     display: none;
   }
-  .portrait-stage {
-    height: clamp(350px, 100vw, 510px);
-  }
   .portrait {
-    height: calc(100% - 56px);
-    max-width: 100%;
+    width: min(100%, 360px);
+  }
+  .hero-foot {
+    width: min(100%, 420px);
+    justify-self: center;
+    padding-block: 8px 18px;
+  }
+  .switch {
+    margin-bottom: 12px;
   }
   .job-ticket {
     margin: 14px auto 16px;

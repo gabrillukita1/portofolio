@@ -6,13 +6,13 @@ export function About() {
   return (
     <section id="about" className="section spread reveal">
       <div className="tear-top" aria-hidden="true" />
-      <div className="tape tape-1" aria-hidden="true" />
-      <span className="about-asterisk" aria-hidden="true">
+      <span className="print-mark about-asterisk" aria-hidden="true">
         ✱
       </span>
 
       <div>
         <h2>{t("nav.about")}</h2>
+        <span className="roundel about-roundel" aria-hidden="true" />
       </div>
 
       <div>

@@ -27,8 +27,7 @@
   position: relative;
   z-index: 3;
   background: var(--cobalt);
-  margin-inline: var(--gutter);
-  padding-inline: clamp(24px, 3vw, 54px);
+  padding-top: max(100px, 7vw);
 }
 
 #about::after,
@@ -85,47 +84,54 @@
   transform: rotate(-2deg);
 }
 
-/* ── Poin 1: Tape di sudut kiri atas blok biru, jauh dari teks ticker ── */
 .tape {
   position: absolute;
-  width: 100px;
-  height: 26px;
-  pointer-events: none;
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(255,255,255,0) 0 3px,
-    rgba(255,255,255,0.2) 3px 4px,
-    rgba(255,255,255,0) 4px 7px
-  ), rgba(250, 212, 232, 0.88);
-  clip-path: polygon(
-    0 0,
-    4px 50%,
-    0 100%,
-    calc(100% - 4px) 100%,
-    100% 50%,
-    calc(100% - 4px) 0
-  );
-  box-shadow: 0 2px 4px rgba(0,0,0,0.22);
-}
-.tape-1 {
-  top: -12px;
-  left: 12px;
+  top: calc(100% + 1vw + 7px);
+  left: var(--gutter);
+  width: 120px;
+  height: 30px;
   transform: rotate(-8deg);
-  z-index: 6;
+  background: repeating-linear-gradient(90deg, transparent 0 5px, var(--pink-pale) 5px 6px), var(--pink);
+  border: 2px solid var(--cream);
+  box-shadow: var(--print-shadow);
+  pointer-events: none;
 }
-
-/* Poin 5: Asterisk oranye besar ~220px, sepertiga keluar tepi kiri bawah blok */
-.about-asterisk {
+.roundel {
+  display: block;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  border: 3px solid var(--cream);
+  background: radial-gradient(circle, var(--orange-red) 0 23%, var(--cream) 24% 44%, var(--cobalt) 45%);
+  box-shadow: var(--print-shadow);
+  pointer-events: none;
+}
+.about-roundel {
+  width: clamp(110px, 9vw, 140px);
+  margin: 24px 0 60px clamp(58px, 7vw, 100px);
+  transform: rotate(7deg);
+}
+.banner-roundel {
   position: absolute;
-  left: -74px;
-  bottom: -78px;
-  font: 220px/1 Georgia, serif;
-  color: #e4452a;
-  transform: rotate(-14deg);
+  top: -18px;
+  right: var(--gutter);
+  width: 50px;
+  transform: rotate(-6deg);
+}
+.print-mark {
+  position: absolute;
   pointer-events: none;
   user-select: none;
-  z-index: 1;
-  clip-path: inset(0 0 78px 74px);
+  color: var(--orange-red);
+  font: 110px/1 Georgia, serif;
+  -webkit-text-stroke: 3px var(--cream);
+  paint-order: stroke fill;
+  text-shadow: 4px 4px var(--ink);
+}
+.about-asterisk {
+  left: -0.19em;
+  bottom: -0.24em;
+  font-size: clamp(160px, 13vw, 200px);
+  transform: rotate(-14deg);
 }
 
 /* Lead paragraph */
@@ -222,7 +228,7 @@ mark {
   bottom: calc(-1 * clamp(36px, 4.5vw, 72px) - 52px);
   width: clamp(180px, 16vw, 220px);
   transform: rotate(-8deg);
-  filter: drop-shadow(5px 6px 0 #060b1b);
+  filter: drop-shadow(4px 4px 0 var(--ink));
   pointer-events: none;
   z-index: 5;
 }
@@ -264,8 +270,9 @@ footer {
   display: flex;
   align-items: center;
   min-height: 158px;
-  padding: 18px;
-  border: var(--rule);
+  margin-inline: calc(-1 * var(--gutter));
+  padding: 18px var(--gutter);
+  border-block: var(--rule);
 }
 .project-banner h2 {
   position: relative;
@@ -273,15 +280,9 @@ footer {
   padding: 0.08em 0.2em 0.15em;
   background: var(--yellow);
 }
-.print-mark {
-  position: absolute;
-  right: 5%;
-  color: #ff5839;
-  font:
-    110px/1 Georgia,
-    serif;
+.banner-asterisk {
+  right: calc(var(--gutter) + 40px);
   transform: rotate(-9deg);
-  text-shadow: 3px 3px var(--ink);
 }
 .projects {
   display: grid;
@@ -547,11 +548,6 @@ footer a:focus-visible {
 }
 
 /* ═══════════════ RESPONSIVE ═══════════════ */
-@media (max-width: 767px) {
-  .about-asterisk {
-    display: none;
-  }
-}
 @media (max-width: 760px) {
   .spread,
   .projects {
@@ -569,8 +565,7 @@ footer a:focus-visible {
     position: static;
   }
   #about {
-    margin-inline: 12px;
-    padding-inline: 20px;
+    padding-block: 88px 120px;
   }
   #about::after,
   #skills::after,
@@ -579,14 +574,8 @@ footer a:focus-visible {
   #about .tear-top {
     height: 12px;
   }
-  .tape-1 {
-    width: 84px;
-    height: 22px;
-    top: -10px;
-    left: 10px;
-  }
-  .about-asterisk {
-    display: none;
+  .about-roundel {
+    margin: 20px 0 0 18px;
   }
   .contact-panel {
     padding: 26px 20px;
@@ -595,9 +584,15 @@ footer a:focus-visible {
     font-size: clamp(1.8rem, 8vw, 2.4rem);
     margin: 14px 0 22px;
   }
+  #skills {
+    padding-bottom: 72px;
+  }
+  .cassette-column {
+    position: static;
+  }
   .cassette {
     left: auto;
-    right: 0;
+    right: var(--gutter);
     bottom: -24px;
     width: 100px;
     transform: rotate(-8deg);
@@ -611,15 +606,14 @@ footer a:focus-visible {
   }
   .project-banner {
     min-height: 128px;
-    padding: 10px;
     background-position: 24% 44%;
   }
   .project-banner h2 {
     font-size: clamp(31px, 8.8vw, 43px);
   }
-  .print-mark {
-    top: -5px;
-    right: 4px;
+  .banner-asterisk {
+    bottom: -16px;
+    right: var(--gutter);
     font-size: 48px;
   }
   .chips li {
