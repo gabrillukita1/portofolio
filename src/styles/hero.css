@@ -49,9 +49,14 @@ h1 {
 h1 span {
   display: block;
   white-space: nowrap;
+}
+html:not(.splash-done) .hero h1 span {
+  opacity: 0;
+}
+.splash-done .hero h1 span {
   animation: name-in 0.85s both;
 }
-h1 span + span {
+.splash-done .hero h1 span + span {
   animation-delay: 80ms;
 }
 @keyframes name-in {
@@ -73,7 +78,9 @@ h1 span + span {
   list-style: none;
   padding: 0;
   margin: 0 0 22px;
-  font: 700 12.5px/1.4 "Courier New", monospace;
+  font:
+    700 12.5px/1.4 "Courier New",
+    monospace;
   letter-spacing: 0.04em;
   color: var(--ink);
 }
@@ -94,6 +101,8 @@ h1 span + span {
 }
 
 .portrait {
+  touch-action: pan-y;
+  overflow: hidden;
   grid-area: portrait;
   position: relative;
   align-self: end;
@@ -116,6 +125,11 @@ h1 span + span {
 .portrait.painting canvas {
   opacity: 1;
 }
+.portrait canvas.portrait-circles {
+  opacity: 1;
+  pointer-events: none;
+  z-index: 1;
+}
 .switch {
   grid-area: switch;
   justify-self: center;
@@ -134,7 +148,9 @@ h1 span + span {
     700 14px Arial,
     sans-serif;
   pointer-events: auto;
-  transition: transform 150ms ease, box-shadow 150ms ease;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease;
 }
 .switch:hover {
   background: white;
@@ -156,7 +172,9 @@ h1 span + span {
   position: absolute;
   top: -28px;
   right: -20px;
-  font: 72px/1 Georgia, serif;
+  font:
+    72px/1 Georgia,
+    serif;
   color: #e4452a;
   transform: rotate(12deg);
   pointer-events: none;
@@ -192,7 +210,7 @@ h1 span + span {
 .ticket-stub {
   margin: 14px -12px 0;
   padding: 9px 12px;
-  border-top: 1px dashed var(--ink);
+  /* border-top: 1px dashed var(--ink); */
   color: var(--cobalt);
 }
 .hero-foot {
@@ -246,8 +264,12 @@ h1 span + span {
   animation-play-state: paused;
 }
 @keyframes ticker-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 @media (max-width: 980px) {

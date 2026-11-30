@@ -1,0 +1,160 @@
+html.splash-gutter {
+  scrollbar-gutter: stable;
+}
+.splash-active,
+.splash-active body {
+  overflow: hidden;
+}
+.opening-splash {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--cobalt);
+  isolation: isolate;
+}
+.opening-splash::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/images/grain.png");
+  opacity: 0.1;
+}
+.opening-splash::after {
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 16px;
+  background: var(--cobalt);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 58%,
+    97% 26%,
+    93% 72%,
+    91% 41%,
+    86% 84%,
+    83% 34%,
+    79% 61%,
+    77% 28%,
+    72% 80%,
+    68% 35%,
+    65% 59%,
+    61% 37%,
+    57% 86%,
+    53% 31%,
+    49% 64%,
+    46% 28%,
+    42% 76%,
+    40% 51%,
+    36% 87%,
+    32% 37%,
+    29% 59%,
+    25% 22%,
+    21% 83%,
+    17% 43%,
+    13% 69%,
+    9% 26%,
+    6% 78%,
+    2% 39%,
+    0 64%
+  );
+}
+.splash-title {
+  position: relative;
+  text-align: center;
+  font: 700 clamp(2.6rem, 10vw, 6.25rem)/0.96 var(--display);
+  letter-spacing: -0.073em;
+  color: var(--cream);
+  text-shadow: 2px 2px var(--yellow);
+}
+.splash-title span {
+  display: block;
+  position: relative;
+  animation: name-in 0.46s both;
+}
+.splash-title span:last-child {
+  animation-delay: 90ms;
+}
+.splash-star {
+  position: absolute;
+  top: -0.45em;
+  right: 0.24em;
+  width: 1.5em;
+  aspect-ratio: 1;
+  background: var(--yellow);
+  clip-path: polygon(
+    50% 0,
+    59% 22%,
+    78% 7%,
+    76% 31%,
+    98% 26%,
+    85% 45%,
+    100% 55%,
+    78% 61%,
+    90% 82%,
+    68% 76%,
+    64% 100%,
+    49% 82%,
+    34% 99%,
+    32% 76%,
+    8% 86%,
+    20% 64%,
+    0 55%,
+    19% 44%,
+    3% 27%,
+    28% 30%,
+    23% 6%,
+    42% 22%
+  );
+  animation: splash-pop 0.85s both;
+}
+@keyframes splash-pop {
+  0% {
+    transform: scale(0) rotate(-18deg);
+  }
+  44% {
+    transform: scale(1.12) rotate(12deg);
+  }
+  63%,
+  100% {
+    transform: scale(1) rotate(12deg);
+  }
+  82% {
+    transform: scale(1.05) rotate(12deg);
+  }
+}
+.splash-count {
+  position: absolute;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--yellow);
+  font:
+    700 13px/1 "Courier New",
+    monospace;
+}
+.splash-count b {
+  color: var(--orange-red);
+  font-size: 20px;
+  animation: splash-spin 4s linear infinite;
+}
+@keyframes splash-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.opening-splash .splash-count::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(42vw, 450px);
+  aspect-ratio: 1;
+  background: radial-gradient(var(--pink) 1.5px, transparent 2px) 0 0 / 7px 7px;
+  mask-image: radial-gradient(at right top, #0007, transparent 70%);
+}

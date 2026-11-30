@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { naturalPortrait, illustratedPortrait } from "./portraitAssets";
 import { useTranslation } from "react-i18next";
 import type { attachPortrait } from "./portraitEngine";
+import { attachPortraitCircles } from "./portraitCircles";
 type Engine = Awaited<ReturnType<typeof attachPortrait>>;
 
 export function PortraitReveal() {
@@ -11,6 +12,11 @@ export function PortraitReveal() {
     selected = useRef(false);
   const [illustrated, setIllustrated] = useState(false),
     [ready, setReady] = useState(false);
+  const circles = useRef<ReturnType<typeof attachPortraitCircles>>(undefined);
+  useEffect(() => {
+    circles.current = attachPortraitCircles(host.current!, () => selected.current);
+    return () => circles.current?.dispose();
+  }, []);
   useEffect(() => {
     const node = host.current!,
       media = matchMedia("(prefers-reduced-motion: reduce)");
@@ -53,6 +59,7 @@ export function PortraitReveal() {
     selected.current = !selected.current;
     setIllustrated(selected.current);
     engine.current?.switchTo(selected.current);
+    circles.current?.refresh();
   }
   return (
     <div className="portrait-stage">

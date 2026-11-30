@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Header } from "./components/Header";
+import { OpeningSplash } from "./components/OpeningSplash";
 import { Hero } from "./sections/Hero";
 import { About, Experience } from "./sections/Background";
 import { Skills } from "./sections/Skills";
@@ -24,6 +25,7 @@ export function App() {
   }, []);
   return (
     <>
+      <OpeningSplash />
       <a className="skip" href="#about">
         {t("skip")}
       </a>
