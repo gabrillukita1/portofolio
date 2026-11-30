@@ -1,7 +1,7 @@
 import { illustratedPortrait, naturalPortrait } from "./portraitAssets";
 
 // Radius in the original brush coordinate system (180 units across the portrait).
-const HOVER_RADIUS = 38;
+const HOVER_RADIUS = 28;
 const HOVER_DURATION = 220;
 const TAP_GROW = 280;
 const TAP_HOLD = 450;
