@@ -276,7 +276,7 @@ html:not(.splash-done) .hero h1 span {
   .stage {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-    grid-template-areas: "intro" "ticket" "foot" "switch" "portrait";
+    grid-template-areas: "intro" "portrait" "switch" "ticket" "foot";
     min-height: 0;
   }
   .intro {

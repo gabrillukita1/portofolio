@@ -4,8 +4,8 @@ import { illustratedPortrait, naturalPortrait } from "./portraitAssets";
 const HOVER_RADIUS = 38;
 const HOVER_DURATION = 220;
 const TAP_GROW = 280;
-const TAP_HOLD = 900;
-const TAP_SHRINK = 300;
+const TAP_HOLD = 450;
+const TAP_SHRINK = 160;
 const REDUCED_HOLD = 1200;
 
 type Point = { x: number; y: number };
